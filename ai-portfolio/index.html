@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="es">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Benjamín Barrera | Portafolio Profesional </title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Portafolio de Benjamín Barrera, estudiante de Ingenieria en informatica ">
+  <meta name="keywords" content="Portafolio Ingeniero en informatica, Benjamín Barrera">
+  <meta name="author" content="Benjamín Barrera">
+  
+  <!-- Google Fonts: Outfit (Headings) & Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       HEADER & NAVIGATION
+       ========================================== -->
+  <header class="header" id="home-header">
+    <div class="container nav-container">
+      <a href="#inicio" class="logo" id="logo-anchor">
+        <span>&lt;</span>BB.AI<span>/&gt;</span>
+      </a>
+      
+      <!-- Checkbox system for pure CSS mobile menu -->
+      <input type="checkbox" id="nav-toggle" class="nav-checkbox">
+      <label for="nav-toggle" class="nav-toggle-btn" id="nav-toggle-label" aria-label="Abrir menú de navegación">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      
+      <nav class="nav-links" id="main-navigation">
+        <a href="#inicio" id="nav-inicio">Inicio</a>
+        <a href="#sobre-mi" id="nav-sobre-mi">Sobre mí</a>
+        <a href="#historia" id="nav-historia">Historia</a>
+        <a href="#conceptos" id="nav-conceptos">Conceptos</a>
+        <a href="#etica" id="nav-etica">Ética</a>
+        <a href="#glosario" id="nav-glosario">Glosario</a>
+        <a href="#proyectos" id="nav-proyectos">Proyectos</a>
+        <a href="#contacto" id="nav-contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    
+    <!-- ==========================================
+         HERO SECTION (INICIO)
+         ========================================== -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 id="hero-main-title">Diseñando el Futuro con <span class="text-gradient">La Informatica</span></h1>
+          <p class="hero-tagline" id="hero-description">
+            Ingeniero en informática, apasionado por la programación y el desarrollo de nuevas obras tecnológicas.
+          </p>
+          <div class="hero-cta">
+            <a href="#proyectos" class="btn btn-primary" id="hero-btn-projects">Explorar Proyectos</a>
+            <a href="#contacto" class="btn btn-secondary" id="hero-btn-contact">Hablemos</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <div class="visual-box" id="hero-dynamic-blob">
+            <!-- Sleek abstract SVG neural network node inside blob -->
+            <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="12" fill="url(#blue-grad)" />
+              <circle cx="20" cy="30" r="6" fill="currentColor" opacity="0.6" />
+              <circle cx="80" cy="30" r="6" fill="currentColor" opacity="0.6" />
+              <circle cx="20" cy="70" r="6" fill="currentColor" opacity="0.6" />
+              <circle cx="80" cy="70" r="6" fill="currentColor" opacity="0.6" />
+              <!-- Connecting lines -->
+              <line x1="50" y1="50" x2="20" y2="30" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.8" />
+              <line x1="50" y1="50" x2="80" y2="30" stroke="currentColor" stroke-width="1.5" opacity="0.8" />
+              <line x1="50" y1="50" x2="20" y2="70" stroke="currentColor" stroke-width="1.5" opacity="0.8" />
+              <line x1="50" y1="50" x2="80" y2="70" stroke="currentColor" stroke-width="1.5" stroke-dasharray="2 2" opacity="0.8" />
+              <!-- Definitions of gradient -->
+              <defs>
+                <linearGradient id="blue-grad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                  <stop stop-color="#00f2fe" />
+                  <stop offset="1" stop-color="#0072ff" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+        </div>
+      </div>
+      
+      <div class="scroll-indicator" id="hero-scroll-indicator">
+        <span>Deslizar</span>
+        <div class="mouse"></div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         SOBRE MÍ
+         ========================================== -->
+    <section id="sobre-mi" class="section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>Sobre Mí</h2>
+          <p>Estudiante de la Universidad Bernardo O'Higgins, próximamente Ingeniero en Informática, encantado con la tecnologia y programación.</p>
+        </div>
+        
+        <div class="about-grid">
+          <div class="about-photo-wrapper" id="profile-container">
+            <img src="img/yio.jpg" alt="Foto profesional de Benjamín Barrera" class="about-photo" id="profile-img">
+          </div>
+          <div class="about-info">
+            <h3 id="profile-name">Benjamín Barrera</h3>
+            <span class="about-career" id="profile-degree">Estudiante de 1° año | Ingeniería en informática | Universidad Bernardo O'Higgins
+            </span>
+            
+            <p class="about-bio" id="profile-biography">
+              Apasionado por descubrir patrones nuevos en la inmensidad de los datos y crear sistemas informáticos innovadores, ademas de estar fascinado por las ultimas innovaciones tecnologicas, con un sueño de crear soluciones que transformen el mundo.
+            </p>
+            
+            <div class="about-vision" id="profile-vision-box">
+              <h4>
+                <!-- Vision Icon -->
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>
+                Visión sobre la IA en la Informática
+              </h4>
+              <p>
+                "Creo que, en el futuro, la Inteligencia Artificial no es simplemente una herramienta tecnológica complementaria; sino que es una redefinición fundamental de cómo ideamos el software. Hemos recorrido de la codificación estricta basada en reglas explícitas a un modelo basado en el aprendizaje a partir del entorno. En la ingeniería informática del mañana, la capacidad de orquestar modelos predictivos de manera eficiente, segura y éticamente responsable determinará el éxito de las soluciones tecnológicas globales."
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         HISTORIA DE LA IA
+         ========================================== -->
+    <section id="historia" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+      <div class="container">
+        <div class="section-title">
+          <h2>Historia de la IA</h2>
+          <p>Un recorrido por los hitos trascendentales que transformaron un sueño matemático en la mayor revolución del siglo XXI.</p>
+        </div>
+        
+        <div class="timeline" id="history-timeline">
+          <!-- Hito 1 -->
+          <div class="timeline-item timeline-item-left">
+            <div class="timeline-content">
+              <span class="timeline-date">1950</span>
+              <h3>El Test de Turing</h3>
+              <p>El matemático británico Alan Turing publica su célebre artículo "Computing Machinery and Intelligence", formulando la pregunta fundamental: *¿Pueden pensar las máquinas?* e introduciendo la prueba definitiva de comportamiento inteligente conocida como el Test de Turing.</p>
+            </div>
+          </div>
+          
+          <!-- Hito 2 -->
+          <div class="timeline-item timeline-item-right">
+            <div class="timeline-content">
+              <span class="timeline-date">1956</span>
+              <h3>La Conferencia de Dartmouth</h3>
+              <p>John McCarthy, Marvin Minsky, Nathaniel Rochester y Claude Shannon organizan el Dartmouth Summer Research Project. Aquí se acuña formalmente el término *Inteligencia Artificial* y se establece el campo científico como una disciplina académica independiente.</p>
+            </div>
+          </div>
+          
+          <!-- Hito 3 -->
+          <div class="timeline-item timeline-item-left">
+            <div class="timeline-content">
+              <span class="timeline-date">1980s</span>
+              <h3>Sistemas Expertos y los Inviernos</h3>
+              <p>La adopción comercial de sistemas expertos basados en reglas complejas vive un auge sin precedentes. Sin embargo, al sobreestimar las expectativas e ignorar las limitaciones computacionales y de adquisición de datos, el campo entra en los llamados "Inviernos de la IA", marcados por fuertes recortes de financiamiento.</p>
+            </div>
+          </div>
+          
+          <!-- Hito 4 -->
+          <div class="timeline-item timeline-item-right">
+            <div class="timeline-content">
+              <span class="timeline-date">2012</span>
+              <h3>El Renacimiento del Deep Learning</h3>
+              <p>La red neuronal convolucional AlexNet gana la prestigiosa competición de reconocimiento visual ImageNet por un margen histórico. Este suceso valida el poder del Deep Learning y marca el inicio de la era moderna de la IA impulsada por el procesamiento masivo con tarjetas de video (GPUs) y Big Data.</p>
+            </div>
+          </div>
+          
+          <!-- Hito 5 -->
+          <div class="timeline-item timeline-item-left">
+            <div class="timeline-content">
+              <span class="timeline-date">2017</span>
+              <h3>La Arquitectura del Transformador</h3>
+              <p>Investigadores de Google publican el histórico artículo académico "Attention Is All You Need", introduciendo la arquitectura del *Transformer*. Este mecanismo de auto-atención revoluciona el procesamiento de secuencias y sienta las bases tecnológicas absolutas para los modelos LLM contemporáneos.</p>
+            </div>
+          </div>
+          
+          <!-- Hito 6 -->
+          <div class="timeline-item timeline-item-right">
+            <div class="timeline-content">
+              <span class="timeline-date">Presente</span>
+              <h3>IA Generativa y Agentes Autónomos</h3>
+              <p>La IA evoluciona velozmente de sistemas de clasificación a inteligencias generativas avanzadas (como ChatGPT, Gemini) y arquitecturas multi-agentes orientadas a la acción. La IA pasa de comprender el entorno a interactuar directamente, programar de manera asistida y automatizar dinámicas científicas y laborales complejas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONCEPTOS DE IA
+         ========================================== -->
+    <section id="conceptos" class="section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>Conceptos Clave de IA</h2>
+          <p>Desglosando los pilares conceptuales y técnicos de los sistemas inteligentes para entender su verdadero alcance.</p>
+        </div>
+        
+        <div class="concepts-grid" id="concepts-container">
+          <!-- Concepto 1 -->
+          <div class="concept-card glass-card" id="card-weak-strong">
+            <div class="concept-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+            </div>
+            <h3>IA Débil vs. IA Fuerte</h3>
+            <p>La delimitación clásica que define el alcance de las habilidades cognitivas del software.</p>
+            
+            <div class="compare-block">
+              <div class="compare-row">
+                <span class="compare-title">IA Débil (Estrecha)</span>
+                <p class="compare-text">Diseñada y optimizada para realizar una tarea específica de manera sobresaliente (ej. análisis de imágenes médicas, motores de recomendación, traducción de textos). Carece de autoconsciencia o entendimiento conceptual autónomo. <strong>Toda la IA existente hoy es débil.</strong></p>
+              </div>
+              <div class="compare-row">
+                <span class="compare-title">IA Fuerte (AGI)</span>
+                <p class="compare-text">Una inteligencia teórica de nivel general que posee habilidades cognitivas humanas integrales. Una AGI podría comprender conceptos abstractos, aprender de dominios completamente nuevos sin reprogramación y transferir destrezas lógicas dinámicamente entre contextos variados.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Concepto 2 -->
+          <div class="concept-card glass-card" id="card-ml-dl">
+            <div class="concept-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+            </div>
+            <h3>Machine Learning vs. Deep Learning</h3>
+            <p>La relación jerárquica de los métodos utilizados para modelar el aprendizaje predictivo.</p>
+            
+            <div class="compare-block">
+              <div class="compare-row">
+                <span class="compare-title">Machine Learning (ML)</span>
+                <p class="compare-text">Un enfoque amplio en informática que entrena algoritmos con datos para identificar patrones y tomar decisiones con intervención humana. Requiere una estructuración meticulosa y extracción manual de variables clave (*feature engineering*) por parte de ingenieros de datos.</p>
+              </div>
+              <div class="compare-row">
+                <span class="compare-title">Deep Learning (DL)</span>
+                <p class="compare-text">Una subcategoría avanzada de ML inspirada en la neurobiología, que utiliza redes neuronales artificiales multicapa (profundas). Estas son capaces de aprender y autoextraer de forma jerárquica y autónoma las características más óptimas directamente de datos crudos no estructurados.</p>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Concepto 3 -->
+          <div class="concept-card glass-card" id="card-pln">
+            <div class="concept-icon">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <h3>Procesamiento del Lenguaje Natural (PLN)</h3>
+            <p>El puente tecnológico para estrechar la brecha comunicativa entre humanos y sistemas informáticos.</p>
+            
+            <div class="compare-block">
+              <div class="compare-row">
+                <span class="compare-title">¿Qué es el PLN?</span>
+                <p class="compare-text">La vertiente de la inteligencia artificial enfocada en posibilitar que el software comprenda, interprete, traduzca y redacte lenguaje natural con la riqueza, coherencia semántica y el contexto propio del habla de las personas.</p>
+              </div>
+              <div class="compare-row">
+                <span class="compare-title">Tecnologías Clave</span>
+                <p class="compare-text">Involucra desde el análisis morfológico tradicional hasta las tecnologías modernas de vectorización semántica (*embeddings*), y arquitecturas avanzadas de atención masiva que hacen posible la existencia de interfaces de conversación contextual fluida como los LLMs.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         ÉTICA DE LA IA
+         ========================================== -->
+    <section id="etica" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+      <div class="container">
+        <div class="section-title">
+          <h2>Ética de la Inteligencia Artificial</h2>
+          <p>Un análisis crítico sobre el impacto social, legal e institucional de la computación cognitiva.</p>
+        </div>
+        
+        <div class="ethics-layout" id="ethics-container">
+          <!-- Sesgos -->
+          <div class="ethics-card glass-card" id="ethics-biases">
+            <h3>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+              Sesgos Algorítmicos
+            </h3>
+            <p>Los algoritmos aprenden a partir de información capturada del comportamiento humano histórico. Si estos datos de entrenamiento contienen sesgos culturales, sociales o de representatividad, la IA no los elimina; los amplifica, perpetuando injusticias sistemáticas en procesos automatizados de contratación laboral, justicia legal y finanzas corporativas.</p>
+            <div class="ethics-stat">Enfoque: Curación y Diversidad de Datos</div>
+          </div>
+          
+          <!-- Privacidad -->
+          <div class="ethics-card glass-card" id="ethics-privacy">
+            <h3>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+              Privacidad y Seguridad
+            </h3>
+            <p>El insumo vital para la mejora y el entrenamiento de los grandes modelos de IA son los datos. La recopilación masiva plantea complejos dilemas sobre los límites de la privacidad individual, la soberanía de la información, el consentimiento para el uso de propiedad intelectual personal y la exposición ante filtraciones masivas.</p>
+            <div class="ethics-stat">Enfoque: Cifrado Homomórfico & Leyes de Datos</div>
+          </div>
+          
+          <!-- Futuro laboral -->
+          <div class="ethics-card glass-card" id="ethics-work">
+            <h3>
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              El Futuro Laboral
+            </h3>
+            <p>La automatización inteligente desplaza tareas cognitivas rutinarias con una celeridad sin precedentes históricos. El gran reto socioeconómico reside en fomentar una transición estructurada hacia una fuerza de trabajo híbrida, enfocando el desarrollo profesional en la sinergia "Humano-en-el-Bucle" e impulsando el reentrenamiento constante de habilidades.</p>
+            <div class="ethics-stat">Enfoque: Colaboración Aumentada y Reskilling</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         GLOSARIO DE 10 TÉRMINOS
+         ========================================== -->
+    <section id="glosario" class="section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>Glosario de Inteligencia Artificial</h2>
+          <p>Una guía conceptual simplificada con diez términos fundamentales para navegar la jerga de la industria.</p>
+        </div>
+        
+        <div class="glossary-grid" id="glossary-container">
+          <!-- Término 1 -->
+          <div class="glossary-item" id="glossary-t1">
+            <div class="glossary-term">Algoritmo <span>Finita</span></div>
+            <p class="glossary-definition">Una secuencia ordenada, estructurada y finita de instrucciones lógicas matemáticas diseñadas paso a paso para resolver una tarea o problema particular.</p>
+          </div>
+          
+          <!-- Término 2 -->
+          <div class="glossary-item" id="glossary-t2">
+            <div class="glossary-term">Red Neuronal Artificial <span>Conectividad</span></div>
+            <p class="glossary-definition">Modelo computacional estructurado con base en capas de nodos interconectados (neuronas) que ajustan sus coeficientes de peso numérico iterativamente para aprender representaciones complejas de los datos.</p>
+          </div>
+          
+          <!-- Término 3 -->
+          <div class="glossary-item" id="glossary-t3">
+            <div class="glossary-term">LLM (Large Language Model) <span>Semántica</span></div>
+            <p class="glossary-definition">Un modelo masivo de aprendizaje profundo de lenguaje que ha sido expuesto a ingentes volúmenes de texto para comprender patrones morfológicos y generar texto de forma contextual e intuitiva.</p>
+          </div>
+          
+          <!-- Término 4 -->
+          <div class="glossary-item" id="glossary-t4">
+            <div class="glossary-term">Fine-Tuning <span>Especialización</span></div>
+            <p class="glossary-definition">El proceso de tomar un modelo de propósito general preentrenado con datos masivos y reentrenarlo levemente usando datos acotados para perfeccionar su desempeño en una labor sumamente específica.</p>
+          </div>
+          
+          <!-- Término 5 -->
+          <div class="glossary-item" id="glossary-t5">
+            <div class="glossary-term">Overfitting (Sobreajuste) <span>Margen de Error</span></div>
+            <p class="glossary-definition">El fenómeno en el cual una red computacional memoriza tan minuciosamente las peculiaridades y ruidos del set de entrenamiento que fracasa drásticamente al intentar generalizar sobre información externa.</p>
+          </div>
+          
+          <!-- Término 6 -->
+          <div class="glossary-item" id="glossary-t6">
+            <div class="glossary-term">Inferencia <span>Producción</span></div>
+            <p class="glossary-definition">La etapa de ejecución en donde un modelo de inteligencia artificial ya estabilizado y entrenado procesa datos reales de entrada y emite una predicción útil u operativa.</p>
+          </div>
+          
+          <!-- Término 7 -->
+          <div class="glossary-item" id="glossary-t7">
+            <div class="glossary-term">Prompt Engineering <span>Optimización</span></div>
+            <p class="glossary-definition">La disciplina de formular, estructurar y optimizar de manera estratégica las consultas de texto (prompts) pasadas a modelos generativos para condicionar e incrementar la calidad y el acierto de su output.</p>
+          </div>
+          
+          <!-- Término 8 -->
+          <div class="glossary-item" id="glossary-t8">
+            <div class="glossary-term">Reinforcement Learning <span>Recompensa</span></div>
+            <p class="glossary-definition">Filosofía de entrenamiento conductual donde una IA (agente) interactúa constantemente con un simulador mediante ensayo y error para maximizar una variable de recompensa numérica definida.</p>
+          </div>
+          
+          <!-- Término 9 -->
+          <div class="glossary-item" id="glossary-t9">
+            <div class="glossary-term">Transformador (Transformer) <span>Atención</span></div>
+            <p class="glossary-definition">Arquitectura disruptiva de red neuronal fundamentada en mecanismos matemáticos de auto-atención para procesar eficientemente relaciones sintácticas bidireccionales en paralelo.</p>
+          </div>
+          
+          <!-- Término 10 -->
+          <div class="glossary-item" id="glossary-t10">
+            <div class="glossary-term">Agente Inteligente <span>Autonomía</span></div>
+            <p class="glossary-definition">Un componente de software autónomo que percibe datos e información de su entorno mediante sensores, procesa dicha entrada lógica y ejecuta tareas o decisiones concretas usando herramientas.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         PROYECTOS (PORTAFOLIO)
+         ========================================== -->
+    <section id="proyectos" class="section-padding" style="background: rgba(255, 255, 255, 0.01);">
+      <div class="container">
+        <div class="section-title">
+          <h2>Proyectos Destacados</h2>
+          <p>Una muestra representativa del trabajo de ingeniería aplicando algoritmos avanzados a problemas y soluciones prácticas.</p>
+        </div>
+        
+        <div class="projects-grid" id="projects-container">
+          <!-- Proyecto 1 -->
+          <article class="project-card glass-card" id="project-neuralvision">
+            <div class="project-image-box">
+              <img src="img/project1.png" alt="" id="">
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tech-badge"></span>
+                <span class="tech-badge"></span>
+              </div>
+              <h3 class="project-title"></h3>
+              <p class="project-desc"></p>
+              <a href="#contacto" class="project-link" id="">
+                Ver Repositorio
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+          
+          <!-- Proyecto 2 -->
+          <article class="project-card glass-card" id="">
+            <div class="project-image-box">
+              <img src="img/project2.png" alt="" id="">
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tech-badge"></span>
+                <span class="tech-badge"></span>
+                <span class="tech-badge"></span>
+              </div>
+              <h3 class="project-title"></h3>
+              <p class="project-desc"></p>
+              <a href="#contacto" class="project-link" id="k">
+                Ver Repositorio
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+          
+          <!-- Proyecto 3 -->
+          <article class="project-card glass-card" id="">
+            <div class="project-image-box">
+              <img src="img/project3.png" alt="" id="">
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tech-badge"></span>
+                <span class="tech-badge"></span>
+              </div>
+              <h3 class="project-title"></h3>
+              <p class="project-desc"></p>
+              <a href="#contacto" class="project-link" id="">
+                Ver Repositorio
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         CONTACTO
+         ========================================== -->
+    <section id="contacto" class="section-padding">
+      <div class="container">
+        <div class="section-title">
+          <h2>Hablemos de tu Próximo Proyecto</h2>
+          <p>¿Tienes un desafío informático, una investigación de datos o buscas colaborar en una solución inteligente? Ponte en contacto.</p>
+        </div>
+        
+        <div class="contact-grid">
+          <div class="contact-info" id="contact-details">
+            <div class="contact-intro">
+              <h3>Información de Contacto</h3>
+              <p>Puedes escribirme por correo tradicional, seguir mis aportes en código o contactarme por mis redes sociales.</p>
+            </div>
+            
+            <div class="contact-methods">
+              <!-- Email -->
+              <div class="contact-method-item" id="method-email">
+                <div class="contact-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div class="contact-method-text">
+                  <h4>Correo Electrónico</h4>
+                  <p>benjaminbarrera446@gmail.com</p>
+                </div>
+              </div>
+              
+              <!-- Location -->
+              <div class="contact-method-item" id="method-location">
+                <div class="contact-icon-box">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div class="contact-method-text">
+                  <h4>Ubicación</h4>
+                  <p>Santiago, Chile</p>
+                </div>
+              </div>
+            </div>
+            
+            <div class="social-links" id="contact-socials">
+            <a href="https://instagram.com/estebanxdd07" class="social-btn" target="_blank">
+    <i class="fab fa-instagram"></i>
+</a>
+
+<a href="https://wa.me/56953605283" class="social-btn" target="_blank">
+     <i class="fab fa-whatsapp"></i>
+</a>
+            </div>
+          </div>
+          
+          <!-- Contact Form (Standard form design, works perfectly visually) -->
+          <form action="#" method="POST" class="contact-form glass-card" id="contact-form-element">
+            <div class="form-group">
+              <label for="form-name">Nombre Completo</label>
+              <input type="text" id="form-name" class="form-input" placeholder="Ej. Alejandro Pérez" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-email">Correo Electrónico</label>
+              <input type="email" id="form-email" class="form-input" placeholder="Ej. alejandro@correo.com" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-subject">Asunto</label>
+              <input type="text" id="form-subject" class="form-input" placeholder="Ej. Colaboración en Proyecto AI" required>
+            </div>
+            
+            <div class="form-group">
+              <label for="form-message">Mensaje</label>
+              <textarea id="form-message" class="form-textarea" placeholder="Describe brevemente tus requerimientos o idea de proyecto..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn btn-primary" style="align-self: flex-start; margin-top: 10px;" id="form-submit-btn">Enviar Mensaje</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer class="footer" id="main-footer">
+    <div class="container footer-content">
+      <div class="logo" style="justify-content: center;" id="footer-logo">
+        <span>&lt;</span>BB.AI<span>/&gt;</span>
+      </div>
+      <p class="footer-text" id="footer-tagline">Desarrollado con pasión, rigor científico y acatamiento ético absoluto.</p>
+      <p class="footer-copyright" id="footer-copyright-text">&copy; 2026 Benjamín Barrera. Diseñado con HTML5 y CSS3. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+  
+  <a href="#inicio" class="back-to-top">↑</a>
+
+</body>
+</html>
